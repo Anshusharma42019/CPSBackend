@@ -27,7 +27,7 @@ const fillAttributesWithAI = async (productName, categoryId) => {
     let existingAttributes = {};
     
     try {
-      const response = await axios.get(`https://computer-b.vercel.app/api/attributes/category/${categoryId}/attributes`);
+      const response = await axios.get(`https://cps-backend-delta.vercel.app/api/attributes/category/${categoryId}/attributes`);
       if (response.data && response.data.attributes) {
         existingAttributes = response.data.attributes;
       }

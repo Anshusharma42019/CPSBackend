@@ -14,9 +14,11 @@ const app = express();
 // Security middleware
 app.use(cors({
   origin: [
-   
     "http://localhost:5173",
     "http://localhost:5000",
+    "https://cps-backend-delta.vercel.app",
+    "https://cps-frontend.vercel.app"
+
     
   ],
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
